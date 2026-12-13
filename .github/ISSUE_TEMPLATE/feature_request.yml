@@ -1,0 +1,17 @@
+name: 功能建议 (Feature Request)
+description: 提出新交互能力、新图册主题或数据源扩展建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 需求背景与目标 (Summary)
+      description: 描述希望解决什么问题，或希望新增什么能力（如历史战役路线、丝绸之路动态展示等）。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 设计设想 (Proposed Behavior)
+      description: 如果有具体的交互方式或视觉呈现想法，欢迎补充。

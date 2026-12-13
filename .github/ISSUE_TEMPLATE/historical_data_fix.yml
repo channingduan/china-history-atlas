@@ -1,0 +1,37 @@
+name: 史实与地理勘误 (Historical Data Fix)
+description: 修正朝代疆域边界、古今地名演变、都城坐标或帝王年号错误
+title: "[Data Fix]: "
+labels: ["historical-data"]
+body:
+  - type: input
+    id: epoch
+    attributes:
+      label: 涉及时期或城市 (Epoch / City)
+      placeholder: "例如：西汉极盛 / 北宋辽夏 / 盛唐安西都护府"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 勘误类别 (Category)
+      options:
+        - 政权疆域边界 (Polity Territory)
+        - 古今地名或都城演变 (City Name / Capital)
+        - 纪年或帝王年号 (Year / Reign Era)
+        - 历史水系或长城走向 (Rivers / Great Wall)
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 当前表现与修订建议 (Current vs Suggested)
+      description: 请说明当前地图展示的问题以及建议调整的内容。
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: 史料或图册依据 (Historical Reference)
+      placeholder: "例如：谭其骧《中国历史地图集》第 X 册、二十四史地理志等"
+    validations:
+      required: true

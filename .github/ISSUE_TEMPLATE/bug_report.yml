@@ -1,0 +1,32 @@
+name: 缺陷反馈 (Bug Report)
+description: 反馈界面渲染异常、交互报错或构建运行问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述 (Description)
+      description: 请简要描述你遇到的问题以及预期行为。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤 (Steps to Reproduce)
+      placeholder: |
+        1. 打开页面并跳转至某一历史时期（如 盛唐 / 中华人民共和国）
+        2. 点击或操作...
+        3. 观察到...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 浏览器与设备环境 (Environment)
+      placeholder: "例如：macOS / Chrome 131 / 1440×900"
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截图或控制台报错 (Screenshots / Console Logs)
+      description: 如方便请粘贴截图或浏览器控制台错误信息。
